@@ -1,4 +1,4 @@
-# Product Store API (Практические №2, №3, №5)
+# Product Store API 
 
 REST API для интернет-магазина товаров.
 
